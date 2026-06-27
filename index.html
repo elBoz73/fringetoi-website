@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Wardrobe — ton dressing numérique sur Android. Compose des tenues, 100 % local et privé.">
+  <title>Wardrobe — Ma garde-robe</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <span class="badge">Android · 100 % local</span>
+      <h1>Wardrobe — Ma garde-robe</h1>
+      <p>Organise tes vêtements et compose tes tenues sur un mannequin. Photos, métadonnées et tenues restent sur ton téléphone.</p>
+      <nav class="top" aria-label="Sections">
+        <a href="#features">Fonctionnalités</a>
+        <a href="#screens">Aperçus</a>
+        <a href="#pricing">Gratuit &amp; Premium</a>
+        <a href="#privacy">Confidentialité</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="features">
+      <h2>Fonctionnalités</h2>
+      <p class="section-lead">Wardrobe est ton dressing numérique : photographie tes vêtements, range-les et compose des tenues, le tout directement sur ton téléphone.</p>
+      <div class="features">
+        <article class="feature">
+          <h3>Photo &amp; détourage</h3>
+          <p>Prends ou importe une photo : le fond est retiré automatiquement sur l’appareil (ML Kit).</p>
+        </article>
+        <article class="feature">
+          <h3>Bibliothèque</h3>
+          <p>Classe hauts, bas, vêtements longs, chaussures et accessoires. Recherche et filtres par couleur, matière, marque.</p>
+        </article>
+        <article class="feature">
+          <h3>Composition de tenues</h3>
+          <p>Visualise une tenue sur un mannequin et place librement plusieurs accessoires (ceinture, sac, colliers…).</p>
+        </article>
+        <article class="feature">
+          <h3>Hors ligne &amp; sans compte</h3>
+          <p>Pas de compte, pas de publicité. Tout fonctionne localement, même sans Internet.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="screens">
+      <h2>Aperçus de l’application</h2>
+      <p class="section-lead">Quelques écrans de Wardrobe. Remplace les visuels par de vraies captures PNG dans <code>docs/assets/screens/</code> quand tu en as.</p>
+      <div class="screens">
+        <figure class="screen-card">
+          <img src="assets/screens/outfit.svg" width="240" height="520" alt="Écran Tenue — composition sur mannequin">
+          <figcaption>Tenue</figcaption>
+        </figure>
+        <figure class="screen-card">
+          <img src="assets/screens/library.svg" width="240" height="520" alt="Écran Bibliothèque — grille de vêtements">
+          <figcaption>Bibliothèque</figcaption>
+        </figure>
+        <figure class="screen-card">
+          <img src="assets/screens/add-garment.svg" width="240" height="520" alt="Écran Ajout — détourage automatique">
+          <figcaption>Ajout d’un vêtement</figcaption>
+        </figure>
+        <figure class="screen-card">
+          <img src="assets/screens/profile.svg" width="240" height="520" alt="Écran Profil — version gratuite et fond de tenue">
+          <figcaption>Profil</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <h2>Gratuit &amp; Premium</h2>
+      <p class="section-lead">Freemium simple : essaie gratuitement, débloque l’illimité avec un seul achat — pas d’abonnement.</p>
+      <div class="pricing">
+        <article class="plan">
+          <h3>Gratuit</h3>
+          <p>Jusqu’à <strong>10 vêtements</strong> (hors accessoires) et <strong>4 accessoires</strong>. Idéal pour découvrir l’app en famille.</p>
+        </article>
+        <article class="plan premium">
+          <h3>Premium (achat unique)</h3>
+          <p>Vêtements et accessoires <strong>illimités</strong>, à vie. Paiement géré par Google Play — Wardrobe ne stocke aucune coordonnée bancaire.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="privacy">
+      <h2>Politique de confidentialité</h2>
+      <p class="section-lead">Dernière mise à jour : 27 juin 2026 · Application <strong>fringetoi.wardrobe</strong></p>
+
+      <div class="privacy">
+        <h3>Résumé</h3>
+        <p>Wardrobe est une application <strong>100&nbsp;% locale</strong> pour tes contenus : photos, métadonnées, tenues et profil restent <strong>sur ton appareil</strong>. Aucune photo ni donnée personnelle (nom, marque, recherche, etc.) n’est envoyée vers un serveur Wardrobe.</p>
+        <p>Des <strong>statistiques d’usage anonymes</strong> (Firebase Analytics) sont collectées pour comprendre comment l’app est utilisée (écrans visités, catégories de vêtements, passage au Premium, etc.).</p>
+
+        <h3>Données stockées localement</h3>
+        <ul>
+          <li><strong>Photos</strong> de vêtements dans le stockage privé de l’application.</li>
+          <li><strong>Métadonnées</strong> (couleur, matière, marque, catégorie, tags).</li>
+          <li><strong>Profil</strong> (nom, préférences, fond de tenue).</li>
+        </ul>
+
+        <h3>Permissions</h3>
+        <ul>
+          <li><strong>Appareil photo</strong> — prendre une photo (facultatif).</li>
+          <li><strong>Accès aux images</strong> — importer depuis la galerie.</li>
+        </ul>
+        <p>Ces permissions ne déclenchent aucun envoi de données vers Internet.</p>
+
+        <h3>Traitement d’image</h3>
+        <p>Le détourage est réalisé <strong>localement</strong> (ML Kit on-device). Aucune image n’est envoyée à un service externe pour ce traitement.</p>
+
+        <h3 id="analytics">Analytics (usage anonyme)</h3>
+        <p>L’application utilise <strong>Google Firebase Analytics</strong> :</p>
+        <ul>
+          <li>Écrans consultés (Tenue, Bibliothèque, Paywall…)</li>
+          <li>Actions génériques : ajout/suppression de vêtement (<strong>catégorie</strong> uniquement), quota atteint, parcours Premium</li>
+          <li>Segment <em>premium_tier</em> (oui/non), sans identité</li>
+        </ul>
+        <p><strong>Non envoyé</strong> : photos, chemins de fichiers, nom de profil, marque, tags, recherche, identifiant publicitaire (désactivé).</p>
+        <p>Données traitées par Google selon la <a href="https://policies.google.com/privacy" rel="noopener">politique de confidentialité de Google</a>.</p>
+
+        <h3>Achats</h3>
+        <p>L’achat unique «&nbsp;Premium&nbsp;» est géré par <strong>Google Play Billing</strong>. Wardrobe ne reçoit ni ne stocke tes informations de paiement.</p>
+
+        <h3>Enfants &amp; familles</h3>
+        <p>L’application ne collecte pas de données personnelles identifiables et convient à un usage familial, sous supervision parentale le cas échéant.</p>
+
+        <h3>Suppression des données</h3>
+        <div class="note">
+          <strong>Données sur le téléphone</strong> — Désinstalle l’application ou efface ses données dans les paramètres Android : photos, garde-robe et profil sont supprimés.<br>
+          <strong>Analytics anonymes</strong> — La désinstallation arrête toute nouvelle collecte. Les statistiques déjà agrégées ne permettent pas de t’identifier individuellement.
+        </div>
+        <p>Pour toute demande liée à la vie privée (RGPD), contacte le développeur (voir ci-dessous).</p>
+
+        <h3>Contact</h3>
+        <p>
+          <a href="https://github.com/elBoz73/fringetoi-website/issues">Ouvrir une demande sur GitHub</a>
+          (confidentialité, suppression de données, questions).
+        </p>
+        <p><em>Pour la Play Store : ajoute ton adresse e-mail ici si Google l’exige — édite <code>docs/index.html</code>.</em></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>
+      Wardrobe ·
+      <a href="https://github.com/elBoz73/fringetoi-website/issues">Contact</a>
+    </p>
+    <p>Politique de confidentialité — application Android Wardrobe (code source non publié).</p>
+  </footer>
+</body>
+</html>

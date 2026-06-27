@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 780" role="img" aria-label="Aperçu écran Profil">
+  <rect width="360" height="780" rx="36" fill="#111"/>
+  <rect x="12" y="12" width="336" height="756" rx="28" fill="#fafafa"/>
+  <rect x="130" y="24" width="100" height="8" rx="4" fill="#111" opacity="0.15"/>
+  <text x="180" y="70" text-anchor="middle" font-family="Segoe UI,sans-serif" font-size="18" font-weight="600" fill="#444">Profil</text>
+  <rect x="28" y="96" width="304" height="120" rx="16" fill="#fff" stroke="#e7e5e4"/>
+  <text x="48" y="128" font-family="Segoe UI,sans-serif" font-size="14" font-weight="600" fill="#444">Version gratuite</text>
+  <text x="48" y="152" font-family="Segoe UI,sans-serif" font-size="12" fill="#78716c">Vêtements : 3 / 10</text>
+  <rect x="48" y="162" width="220" height="8" rx="4" fill="#ede9fe"/>
+  <rect x="48" y="162" width="66" height="8" rx="4" fill="#7c5cbf"/>
+  <rect x="28" y="232" width="304" height="48" rx="12" fill="#fff" stroke="#e7e5e4"/>
+  <rect x="28" y="300" width="304" height="180" rx="16" fill="#fff" stroke="#e7e5e4"/>
+  <text x="48" y="330" font-family="Segoe UI,sans-serif" font-size="14" font-weight="600" fill="#444">Fond de la tenue</text>
+  <rect x="48" y="350" width="56" height="28" rx="14" fill="#7c5cbf" opacity="0.2"/>
+  <rect x="112" y="350" width="56" height="28" rx="14" fill="#fff" stroke="#ddd"/>
+  <rect x="176" y="350" width="56" height="28" rx="14" fill="#f5f0e6" stroke="#ddd"/>
+</svg>
